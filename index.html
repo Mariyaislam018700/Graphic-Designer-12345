@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CreativeX — Graphic Design Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- ═══════════════ HEADER ═══════════════ -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">CX</span>
+        <span class="logo-text">CreativeX</span>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link nav-cta">Start Project</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div class="nav-mobile" id="navMobile">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Start Project</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for new projects · 2026
+      </div>
+
+      <h1 class="hero-title reveal reveal-delay-1">
+        We design<br>
+        <em>brands that</em><br>
+        <span class="title-outline">leave marks.</span>
+      </h1>
+
+      <p class="hero-sub reveal reveal-delay-2">
+        A futuristic design studio crafting brand identities,
+        digital experiences &amp; visual systems for bold companies.
+      </p>
+
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#work" class="btn-primary">
+          <span>View Our Work</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">Get a Quote</a>
+      </div>
+
+      <div class="hero-stats reveal reveal-delay-4">
+        <div class="stat">
+          <strong>180+</strong>
+          <span>Projects Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>98%</strong>
+          <span>Client Satisfaction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>7+</strong>
+          <span>Years Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal reveal-delay-2">
+      <div class="hero-card-stack">
+        <div class="floating-card card-a">
+          <div class="card-icon">🎨</div>
+          <div>
+            <div class="card-label">Brand Identity</div>
+            <div class="card-sub">NovaTech Inc.</div>
+          </div>
+          <div class="card-badge">✓</div>
+        </div>
+        <div class="floating-card card-b">
+          <div class="card-icon">⚡</div>
+          <div>
+            <div class="card-label">UI/UX Design</div>
+            <div class="card-sub">Pulse Finance</div>
+          </div>
+          <div class="card-badge">✓</div>
+        </div>
+        <div class="floating-card card-c">
+          <div class="card-icon">🚀</div>
+          <div>
+            <div class="card-label">Motion Design</div>
+            <div class="card-sub">Orion Agency</div>
+          </div>
+          <div class="card-badge card-badge--live">Live</div>
+        </div>
+        <div class="hero-ring"></div>
+        <div class="hero-dot-grid"></div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MARQUEE ═══════════════ -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>Brand Identity</span><span class="sep">✦</span>
+        <span>UI/UX Design</span><span class="sep">✦</span>
+        <span>Logo Design</span><span class="sep">✦</span>
+        <span>Motion Graphics</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Social Media</span><span class="sep">✦</span>
+        <span>Packaging</span><span class="sep">✦</span>
+        <span>Print Design</span><span class="sep">✦</span>
+        <!-- Duplicated for infinite scroll -->
+        <span>Brand Identity</span><span class="sep">✦</span>
+        <span>UI/UX Design</span><span class="sep">✦</span>
+        <span>Logo Design</span><span class="sep">✦</span>
+        <span>Motion Graphics</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Social Media</span><span class="sep">✦</span>
+        <span>Packaging</span><span class="sep">✦</span>
+        <span>Print Design</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ SERVICES ═══════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">What We Do</div>
+        <h2 class="section-title">Craft &amp; Precision<br>in every pixel.</h2>
+        <p class="section-desc">End-to-end creative solutions built for brands that demand excellence.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal" data-index="01">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+          </div>
+          <div class="service-num">01</div>
+          <h3>Brand Identity</h3>
+          <p>Comprehensive visual identity systems — logos, typography, color systems, and brand guidelines that make your brand unmistakable.</p>
+          <a href="#contact" class="service-link">Explore →</a>
+          <div class="service-hover-bg"></div>
+        </div>
+
+        <div class="service-card reveal" data-index="02">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="service-num">02</div>
+          <h3>UI/UX Design</h3>
+          <p>Intuitive, conversion-driven interfaces for web and mobile. From wireframes to polished high-fidelity prototypes.</p>
+          <a href="#contact" class="service-link">Explore →</a>
+          <div class="service-hover-bg"></div>
+        </div>
+
+        <div class="service-card reveal" data-index="03">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          </div>
+          <div class="service-num">03</div>
+          <h3>Motion &amp; Video</h3>
+          <p>Kinetic brand animations, social reels, explainer videos, and motion graphics that captivate and convert.</p>
+          <a href="#contact" class="service-link">Explore →</a>
+          <div class="service-hover-bg"></div>
+        </div>
+
+        <div class="service-card reveal" data-index="04">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </div>
+          <div class="service-num">04</div>
+          <h3>Social Media Design</h3>
+          <p>Scroll-stopping creatives for Instagram, LinkedIn, Facebook and beyond — templates, campaigns, and rebrands.</p>
+          <a href="#contact" class="service-link">Explore →</a>
+          <div class="service-hover-bg"></div>
+        </div>
+
+        <div class="service-card reveal" data-index="05">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <div class="service-num">05</div>
+          <h3>Packaging Design</h3>
+          <p>Premium product packaging that stands out on shelves and communicates your brand's luxury positioning instantly.</p>
+          <a href="#contact" class="service-link">Explore →</a>
+          <div class="service-hover-bg"></div>
+        </div>
+
+        <div class="service-card service-card--cta reveal">
+          <div class="cta-card-inner">
+            <h3>Have a project in mind?</h3>
+            <p>Let's create something extraordinary together.</p>
+            <a href="#contact" class="btn-primary btn-sm">
+              <span>Start Now</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="cta-card-orb"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PORTFOLIO ═══════════════ -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Portfolio</div>
+        <h2 class="section-title">Work that<br>speaks volumes.</h2>
+      </div>
+
+      <div class="work-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="ui">UI/UX</button>
+        <button class="filter-btn" data-filter="motion">Motion</button>
+      </div>
+
+      <div class="work-grid">
+
+        <div class="work-item work-item--large reveal" data-category="branding">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1636955816868-fcb881e57954?q=80&w=1400&auto=format&fit=crop" alt="NovaTech Brand Identity" loading="lazy">
+            <div class="work-overlay">
+              <div class="work-info">
+                <span class="work-tag">Branding</span>
+                <h3>NovaTech Identity System</h3>
+                <p>Complete rebrand — logo, typography, color system, brand guidelines.</p>
+                <a href="#" class="work-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <strong>NovaTech Inc.</strong>
+            <span>Brand Identity</span>
+          </div>
+        </div>
+
+        <div class="work-item reveal" data-category="ui">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?q=80&w=900&auto=format&fit=crop" alt="Pulse Finance App" loading="lazy">
+            <div class="work-overlay">
+              <div class="work-info">
+                <span class="work-tag">UI/UX</span>
+                <h3>Pulse Finance App</h3>
+                <p>Mobile banking app redesign with 40% conversion uplift.</p>
+                <a href="#" class="work-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <strong>Pulse Finance</strong>
+            <span>UI/UX Design</span>
+          </div>
+        </div>
+
+        <div class="work-item reveal" data-category="motion">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1604882737272-ee6e5fae7a02?q=80&w=900&auto=format&fit=crop" alt="Orion Motion" loading="lazy">
+            <div class="work-overlay">
+              <div class="work-info">
+                <span class="work-tag">Motion</span>
+                <h3>Orion Brand Film</h3>
+                <p>60-second brand story that earned 2M+ views at launch.</p>
+                <a href="#" class="work-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <strong>Orion Agency</strong>
+            <span>Motion Design</span>
+          </div>
+        </div>
+
+        <div class="work-item reveal" data-category="branding">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=900&auto=format&fit=crop" alt="Luxe Packaging" loading="lazy">
+            <div class="work-overlay">
+              <div class="work-info">
+                <span class="work-tag">Packaging</span>
+                <h3>Luxe Cosmetics Line</h3>
+                <p>Premium packaging system across 24 SKUs.</p>
+                <a href="#" class="work-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <strong>Luxe Beauty</strong>
+            <span>Packaging Design</span>
+          </div>
+        </div>
+
+        <div class="work-item work-item--wide reveal" data-category="ui">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1400&auto=format&fit=crop" alt="Vertex Dashboard" loading="lazy">
+            <div class="work-overlay">
+              <div class="work-info">
+                <span class="work-tag">UI/UX</span>
+                <h3>Vertex SaaS Dashboard</h3>
+                <p>Enterprise analytics dashboard — data-dense yet elegantly minimal.</p>
+                <a href="#" class="work-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <strong>Vertex Cloud</strong>
+            <span>UI/UX · Web Design</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="work-cta reveal">
+        <a href="#contact" class="btn-ghost btn-lg">See Full Portfolio →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROCESS ═══════════════ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">How We Work</div>
+        <h2 class="section-title">From brief to<br>brilliant, fast.</h2>
+      </div>
+
+      <div class="process-steps">
+
+        <div class="process-step reveal">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Discovery</h3>
+            <p>We deep-dive into your brand, audience, competitors, and goals. A thorough brief saves months of revisions.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Strategy</h3>
+            <p>We map the creative direction — moodboards, positioning frameworks, and concept exploration before a single pixel is placed.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Design</h3>
+            <p>Concept to high-fidelity. We iterate rapidly with client feedback baked into the workflow — no surprises at the end.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Deliver</h3>
+            <p>Export-ready files, style guides, and full asset handover. We stay on as creative partners long after launch.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+  <section class="testimonials" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Testimonials</div>
+        <h2 class="section-title">Words from<br>our clients.</h2>
+      </div>
+
+      <div class="testi-grid">
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"CreativeX transformed our brand identity completely. The new visual system helped us raise our Series A — investors loved the professionalism."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">MR</div>
+            <div>
+              <strong>Marcus Reid</strong>
+              <span>CEO, NovaTech Inc.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The UI redesign boosted our app conversion by 40%. They don't just make things beautiful — they make them work."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AK</div>
+            <div>
+              <strong>Aisha Khan</strong>
+              <span>Product Lead, Pulse Finance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Fast, talented, and genuinely invested in our success. Our packaging rebrand sold out the first production run within 3 weeks."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SL</div>
+            <div>
+              <strong>Sophie Laurent</strong>
+              <span>Founder, Luxe Beauty</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Logos -->
+      <div class="clients-bar reveal">
+        <p class="clients-label">Trusted by forward-thinking companies</p>
+        <div class="client-logos">
+          <span>NovaTech</span>
+          <span>Pulse</span>
+          <span>Orion</span>
+          <span>Vertex</span>
+          <span>Luxe</span>
+          <span>Axiom</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+
+        <div class="contact-left reveal">
+          <div class="section-tag">Get in Touch</div>
+          <h2 class="section-title">Let's build<br>something great.</h2>
+          <p>Tell us about your project. We respond within 24 hours and offer a free 30-minute discovery call.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>hello@creativex.studio</span>
+            </div>
+            <div class="contact-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1 19.79 19.79 0 0 1 1.61 4.5a2 2 0 0 1 1.98-2.18h3a2 2 0 0 1 2 1.72c.13.96.33 1.9.62 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.17 6.17l1.27-1.27a2 2 0 0 1 2.11-.45c.91.29 1.85.49 2.81.62A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+1 (555) 482-9020</span>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="social-btn">Behance</a>
+            <a href="#" class="social-btn">Dribbble</a>
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Alex Morgan" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="alex@company.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="branding">Brand Identity</option>
+                <option value="ui">UI/UX Design</option>
+                <option value="motion">Motion & Video</option>
+                <option value="social">Social Media</option>
+                <option value="packaging">Packaging</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Project Budget</label>
+              <select id="budget" name="budget">
+                <option value="">Select budget range...</option>
+                <option value="starter">$1,000 – $3,000</option>
+                <option value="growth">$3,000 – $10,000</option>
+                <option value="premium">$10,000 – $25,000</option>
+                <option value="enterprise">$25,000+</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project, timeline, and goals..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <div class="form-success" id="formSuccess">
+              <span>✓</span> Message sent! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+    <div class="contact-orb"></div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark">CX</span>
+            <span class="logo-text">CreativeX</span>
+          </div>
+          <p>A design studio obsessed with craft, strategy, and the brands of tomorrow.</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <strong>Studio</strong>
+            <a href="#">About Us</a>
+            <a href="#">Our Work</a>
+            <a href="#">Process</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <strong>Services</strong>
+            <a href="#">Brand Identity</a>
+            <a href="#">UI/UX Design</a>
+            <a href="#">Motion Design</a>
+            <a href="#">Packaging</a>
+          </div>
+          <div class="footer-col">
+            <strong>Connect</strong>
+            <a href="#">Behance</a>
+            <a href="#">Dribbble</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CreativeX Studio. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
